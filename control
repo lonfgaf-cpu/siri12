@@ -1,0 +1,9 @@
+Package: com.tweak.siriai
+Name: SiriAI
+Version: 0.1
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, preferenceloader
+Section: Tweaks
+Description: Siri + Gemini (iOS 12, thu nghiem)
+Maintainer: you
+Author: you

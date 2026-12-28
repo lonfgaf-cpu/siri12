@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>entry</key><dict><key>cell</key><string>PSLinkCell</string><key>label</key><string>SiriAI</string></dict>
+<key>items</key><array>
+<dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>Bật SiriAI</string><key>key</key><string>enabled</string><key>default</key><true/><key>defaults</key><string>com.tweak.siriai</string></dict>
+<dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Gemini API key</string></dict>
+<dict><key>cell</key><string>PSSecureEditTextCell</string><key>label</key><string>Key</string><key>key</key><string>apiKey</string><key>defaults</key><string>com.tweak.siriai</string></dict>
+<dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Model</string></dict>
+<dict><key>cell</key><string>PSEditTextCell</string><key>label</key><string>Model</string><key>key</key><string>model</string><key>default</key><string>gemini-flash-latest</string><key>defaults</key><string>com.tweak.siriai</string></dict>
+</array></dict></plist>
