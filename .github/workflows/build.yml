@@ -1,0 +1,21 @@
+name: build-deb
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: if [ -f SiriAI.zip ]; then unzip -o SiriAI.zip; fi
+      - run: brew install ldid dpkg make
+      - run: |
+          git clone --recursive https://github.com/theos/theos.git "$HOME/theos"
+          git clone --depth 1 https://github.com/theos/sdks.git /tmp/sdks
+          cp -R /tmp/sdks/iPhoneOS12.4.sdk "$HOME/theos/sdks/"
+      - run: |
+          export THEOS="$HOME/theos"
+          export PATH="$(brew --prefix make)/libexec/gnubin:$PATH"
+          make package FINALPACKAGE=1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SiriAI-deb
+          path: packages/*.deb
